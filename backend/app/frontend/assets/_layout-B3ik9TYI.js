@@ -1,0 +1,1 @@
+import{s as e,z as t}from"./index-ClcLXZs3.js";var n=t();function r(){let{user:t}=e();return n.jsx(`div`,{children:n.jsxs(`div`,{children:[n.jsxs(`h1`,{className:`text-2xl truncate max-w-sm`,children:[`Hi, `,t?.full_name||t?.email,` 👋`]}),n.jsx(`p`,{className:`text-muted-foreground`,children:`Welcome back, nice to see you again!!!`})]})})}export{r as component};
